@@ -1,0 +1,6 @@
+﻿streamlit==1.30.0
+pandas
+streamlit
+pandas
+google-generativeai
+# その他、import しているライブラリがあれば追記
